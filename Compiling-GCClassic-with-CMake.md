@@ -19,9 +19,9 @@ cd ..
 
 The steps for building the executable and installing it to your run directory are given below.
 
-1. Create a build directory in your run directory.
+1. Create a build directory in your run directory. For this step, it's okay to use an existing GEOS-Chem Classic run directory. Just make sure `<path to run dir>/getRunInfo` exists.
    ```sh
-   cd <path to run dir>       # i.e. the path to gchp_standard
+   cd <path to run dir>       # e.g. path to geosfp_4x5_standard
    mkdir build
    cd build
    ```
