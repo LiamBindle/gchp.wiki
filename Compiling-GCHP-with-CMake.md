@@ -48,4 +48,4 @@ After installing GCHP's external third party dependencies you are ready to compi
    make
    make install
    ```
-   Note that recompiling GCHP is done by rerunning `make` (which files need to be recompiled is handled automatically). Additionally, you can `make clean` to start restart the build.
+   Note that recompiling GCHP is done by rerunning `make` (which files need to be recompiled is handled automatically). Additionally, you can `make clean` to restart the build.
