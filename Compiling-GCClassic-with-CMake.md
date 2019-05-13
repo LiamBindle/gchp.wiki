@@ -28,7 +28,7 @@ The steps for building the executable and installing it to your run directory ar
 
 2. Run CMake to configure the build and generate the build scripts.
    ```sh
-   cmake <path to GEOS-Chem code>  # Again, first call needs to point to the source code. Subsequent calls can point to the source dir or build dir
+   cmake <path to GEOS-Chem code>
    ```
 
 3. Compile the executable and install it in your run directory.
