@@ -12,3 +12,7 @@ Thanks!<br>&mdash;Liam
     - **I haven't added support for GCC yet**. I'll add GCC support sometime in the next little while.
 - An MPI library ([OpenMPI](https://www.open-mpi.org/software/), [MVAPICH2](http://mvapich.cse.ohio-state.edu/downloads/), [MPICH](https://www.mpich.org/downloads/), and [SGI MPT](https://downloads.linux.hpe.com/SDR/project/mpi/)).
     - I have only tested with OpenMPI
+
+## Tutorials
+- [Compiling GCClassic with CMake](https://github.com/LiamBindle/gchp/wiki/Compiling-GCClassic-with-CMake)
+- [Compiling GCHP with CMake]https://github.com/LiamBindle/gchp/wiki/Compiling-GCHP-with-CMake)
