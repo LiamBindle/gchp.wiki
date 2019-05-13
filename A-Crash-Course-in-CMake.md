@@ -4,7 +4,7 @@ You should think of the `cmake` command as an interactive tool for configuring t
 
 The basic usage of the `cmake` command is 
 ```
-cmake [-D<var name>=<value> ...] [-U<var name> ...] <path to source>
+cmake [-D<var name>=<value> ...] [-U<var name> ...] <path to source dir or build dir>
 ```
 and the description of these arguments is given below.
 
