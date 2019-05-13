@@ -3,7 +3,7 @@ Here are some tutorials for test-driving building GEOS-Chem Classic and GCHP wit
 Thanks!<br>&mdash;Liam
 
 ## Requirements for GEOS-Chem Classic
-- A Fortran compiler (recommended: [Intel](https://software.intel.com/en-us/fortran-compilers), ~~free alternatives: [GNU](https://gcc.gnu.org/), and [PGI](https://www.pgroup.com/products/community.htm) (not yet supported)~~)
+- Fortran compiler (recommended: [Intel](https://software.intel.com/en-us/fortran-compilers), ~~free alternatives: [GNU](https://gcc.gnu.org/), and [PGI](https://www.pgroup.com/products/community.htm) (not yet supported)~~)
     - **I haven't added support for GCC yet**. I'll add GCC support sometime in the next little while.
 - [CMake](https://cmake.org/download/) (version 3.5 or newer)
 - [NetCDF-4](https://www.unidata.ucar.edu/downloads/netcdf/index.jsp) (NetCDF-C and NetCDF-Fortran)
