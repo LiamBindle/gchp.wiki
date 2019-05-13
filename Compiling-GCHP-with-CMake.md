@@ -53,7 +53,7 @@ GCHP's external third-party dependencies are [ESMF](https://www.earthsystemcog.o
 
 **Note:** The same install location can be used for multiple compilers. This makes it easy to share a single install location between multiple users using multiple compilers on the same cluster.
 
-## 3. Compiling the GCHP executable
+## 3. Compile the GCHP executable
 
 After installing GCHP's external third party dependencies you are ready to compile the GCHP executable. The steps for building the executable and installing it to your run directory are given below.
 
