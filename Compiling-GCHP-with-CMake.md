@@ -1,6 +1,6 @@
 ## Installing GCHP's third party dependencies
 
-GCHP's external third party dependencies are [ESMF](<https://www.earthsystemcog.org/projects/esmf/download/>) (version 8.0.0 or newer), and [gFTL](<https://github.com/nasa/gFTL>), and they only need to be compiled/installed once. You can install them manually, but it is usually quicker to use [gchp-thirdparty](<https://github.com/LiamBindle/gchp-thirdparty>). Below are the installation steps for using [gchp-thirdparty](<https://github.com/LiamBindle/gchp-thirdparty>).
+GCHP's external third party dependencies are [ESMF](<https://www.earthsystemcog.org/projects/esmf/download/>) (version 8.0.0 or newer) and [gFTL](<https://github.com/nasa/gFTL>). These are easily installed using [gchp-thirdparty](<https://github.com/LiamBindle/gchp-thirdparty>). Below are the install instructions for [gchp-thirdparty](<https://github.com/LiamBindle/gchp-thirdparty>).
 
 1. Clone the [gchp-thirdparty](<https://github.com/LiamBindle/gchp-thirdparty>) repo and create a build directory.
    ```sh
@@ -14,7 +14,6 @@ GCHP's external third party dependencies are [ESMF](<https://www.earthsystemcog.
    cmake ..
    cmake -DCMAKE_INSTALL_PREFIX=<path to install location> .
    ```
-   Take note of where you install to. You will need to specify this location to CMake when building the GCHP executable.
 
 3. Compile and install the libraries.
    ```sh
@@ -42,7 +41,7 @@ After installing GCHP's external third party dependencies you are ready to compi
    cmake <path to GEOS-Chem code>
    cmake -DGCHP_THIRDPARTY=<path to installed location> .
    ```
-   The first command will return an error saying it wasn't able to find where GCHP's third party dependencies were installed. The second command tells CMake where they are installed.
+   The first command will return an error saying it wasn't able to find where GCHP's third-party dependencies were installed. The second command tells CMake where they are installed.
 
 3. Compile the GCHP executable and install it in your run directory.
    ```sh
