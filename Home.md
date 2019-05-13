@@ -15,4 +15,4 @@ Thanks!<br>&mdash;Liam
 
 ## Tutorials
 - [Compiling GCClassic with CMake](https://github.com/LiamBindle/gchp/wiki/Compiling-GCClassic-with-CMake)
-- [Compiling GCHP with CMake]https://github.com/LiamBindle/gchp/wiki/Compiling-GCHP-with-CMake)
+- [Compiling GCHP with CMake](https://github.com/LiamBindle/gchp/wiki/Compiling-GCHP-with-CMake)
