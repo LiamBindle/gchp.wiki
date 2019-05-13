@@ -1,1 +1,1 @@
-Welcome to the gchp wiki!
+Here are some tutorials for test-driving building GEOS-Chem Classic and GCHP with CMake. Feedback is greatly appreciated and please let me know if you run into any problems! I'm in the process of making the build more robust, so apologies in advance in you get errors!<br>&mdash;Liam
