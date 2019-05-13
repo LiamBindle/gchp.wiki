@@ -1,4 +1,6 @@
-Here are some tutorials for test-driving building GEOS-Chem Classic and GCHP with CMake. Feedback is greatly appreciated and please let me know if you run into any problems! I'm in the process of making the build more robust, so apologies in advance in you get errors!<br>&mdash;Liam
+Here are some tutorials for test-driving building GEOS-Chem Classic and GCHP with CMake. Feedback is greatly appreciated and please let me know if you run into any problems! I'm in the process of making the build more robust, so apologies in advance in you get errors!
+
+Thanks!<br>&mdash;Liam
 
 ## Requirements for GEOS-Chem Classic
 - A Fortran compiler (recommended: [Intel](https://software.intel.com/en-us/fortran-compilers), ~~free alternatives: [GNU](https://gcc.gnu.org/), and [PGI](https://www.pgroup.com/products/community.htm) (not yet supported)~~)
