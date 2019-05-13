@@ -45,7 +45,7 @@ GCHP's external third-party dependencies are [ESMF](https://www.earthsystemcog.o
    cmake ..
    cmake -DCMAKE_INSTALL_PREFIX=../install .
    ```
-3. Compile and install. This will take a while (~30 min) and you will see lots of warnings.
+3. Compile and install. This will take about 20 minutes.
    ```sh
    make
    make install
@@ -67,11 +67,11 @@ After installing GCHP's external third party dependencies you are ready to compi
 2. Run CMake to configure the build and generate the build scripts.
    ```sh
    cmake <path to GEOS-Chem code>  # Again, first call needs to point to the source code. Subsequent calls can point to the source dir or build dir
-   cmake -DGCHP_THIRDPARTY=<path to installed location> .
+   cmake -DGCHP_THIRDPARTY_INSTALL=<path to installed location> .
    ```
    The first command will return an error saying it wasn't able to find where GCHP's third-party dependencies were installed. The second command tells CMake where they are installed.
 
-3. Compile the GCHP executable and install it in your run directory. This will take a little while (~15 min) but you shouldn't see any warnings.
+3. Compile the GCHP executable and install it in your run directory. This will take a little while (~10 min).
    ```sh
    make -j
    make install
