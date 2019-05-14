@@ -34,6 +34,7 @@ GCHP depends on two more libraries, [ESMF](https://www.earthsystemcog.org/projec
    make
    make install
    ```
+Note: The same install location can be used for multiple compilers. This makes it easy to share a single install location between multiple users using multiple compilers on the same cluster.
 
 ---
 
