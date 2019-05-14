@@ -6,26 +6,10 @@ which creates `report.tar.gz` with the files I need to see what went wrong. My c
 
 Thanks again!<br>&mdash;Liam
 
-## 1. Download the updated source code
-The demo branches with CMake support are "feature/CMakeDemo" on [LiamBindle/geos-chem](https://github.com/LiamBindle/geos-chem) and [LiamBindle/gchp](https://github.com/LiamBindle/gchp). The following snippet will clone the repos and checkout the appropriate branches.
-```sh
-git clone https://github.com/LiamBindle/geos-chem GC
-git clone https://github.com/LiamBindle/gchp      GC/GCHP
-cd GC
-git checkout feature/CMakeDemo
-cd GCHP
-git checkout feature/CMakeDemo
-cd ../..
-```
+## Pre: Install additional requirements
+**Note:** If you're working on Stetson (at Dalhousie), these are already installed to `xxxxxxxxx`, so you can skip to the next section. 
 
-Since you're just testing compiling GCHP with CMake, rather than setting up a proper run directory, you can just make a directory called `gchp_standard` (the name is important).
-```sh
-mkdir gchp_standard  # good enough for testing compiling GCHP with CMake
-```
-
-## 2. Install GCHP's external third-party dependencies
-
-GCHP's external third-party dependencies are [ESMF](https://www.earthsystemcog.org/projects/esmf/download/) (version 8.0.0 or newer) and [gFTL](https://github.com/nasa/gFTL). These can be installed with [gchp-thirdparty](https://github.com/LiamBindle/gchp-thirdparty) as described below. **This step only needs to be done the first time you set up GCHP** (subsequent GCHP builds can reuse the install).
+GCHP depends on two more libraries: [ESMF](https://www.earthsystemcog.org/projects/esmf/download/) (version 8.0.0 or newer) and [gFTL](https://github.com/nasa/gFTL). These libraries can be installed easily with [gchp-thirdparty](https://github.com/LiamBindle/gchp-thirdparty). You can install these yourself (local install), or ask your system administrator to install these for all users. Below are the steps for installing these libraries with [gchp-thirdparty](https://github.com/LiamBindle/gchp-thirdparty).
 
 1. Clone the [gchp-thirdparty](<https://github.com/LiamBindle/gchp-thirdparty>) repo and create a build directory.
    ```sh
@@ -51,11 +35,28 @@ GCHP's external third-party dependencies are [ESMF](https://www.earthsystemcog.o
    make install
    ```
 
-**Note:** The same install location can be used for multiple compilers. This makes it easy to share a single install location between multiple users using multiple compilers on the same cluster.
+---
 
-## 3. Compile the GCHP executable
+## 1. Download the updated source code
+The demo branches with CMake support are "feature/CMakeDemo" on [LiamBindle/geos-chem](https://github.com/LiamBindle/geos-chem) and [LiamBindle/gchp](https://github.com/LiamBindle/gchp). The following snippet will clone the repos and checkout the appropriate branches.
+```sh
+git clone https://github.com/LiamBindle/geos-chem GC
+git clone https://github.com/LiamBindle/gchp      GC/GCHP
+cd GC
+git checkout feature/CMakeDemo
+cd GCHP
+git checkout feature/CMakeDemo
+cd ../..
+```
 
-After installing GCHP's external third party dependencies you are ready to compile the GCHP executable. The steps for building the executable and installing it to your run directory are given below.
+Since you're just testing compiling GCHP with CMake, rather than setting up a proper run directory, you can just make a directory called `gchp_standard` (the name is important).
+```sh
+mkdir gchp_standard  # good enough for testing compiling GCHP with CMake
+```
+
+## 2. Compile the GCHP executable
+
+Now we need to configure the build, compile GCHP, and then install the built executable in your run directory. The steps for this are shown below.
 
 1. Create a build directory in your run directory.
    ```sh
