@@ -7,7 +7,7 @@ which creates `report.tar.gz` with the files I need to see what went wrong. My c
 Thanks again!<br>&mdash;Liam
 
 ## Pre: Install third-party libraries
-**Note:** If you're working on Stetson (at Dalhousie), these are already installed to `/software/gchp-thirdparty`, so you can skip to the next section.
+**Note:** If you're working on Stetson (at Dalhousie), these are already installed to `/software/gchp‑thirdparty`, so you can skip to the next section.
 
 GCHP depends on two more libraries, [ESMF](https://www.earthsystemcog.org/projects/esmf/download/) (version 8.0.0 or newer) and [gFTL](https://github.com/nasa/gFTL), which can installed easily with [gchp-thirdparty](https://github.com/LiamBindle/gchp-thirdparty). You can install these yourself (local install), or ask your system administrator to install these for all users. Below are the steps for installing these libraries with [gchp-thirdparty](https://github.com/LiamBindle/gchp-thirdparty).
 
