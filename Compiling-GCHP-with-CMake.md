@@ -6,10 +6,10 @@ which creates `report.tar.gz` with the files I need to see what went wrong. My c
 
 Thanks again!<br>&mdash;Liam
 
-## Pre: Install additional requirements
-**Note:** If you're working on Stetson (at Dalhousie), these are already installed to `xxxxxxxxx`, so you can skip to the next section. 
+## Pre: Install third-party libraries
+**Note:** If you're working on Stetson (at Dalhousie), these are already installed to `xxxxxxxxx`, so you can skip to the next section.
 
-GCHP depends on two more libraries: [ESMF](https://www.earthsystemcog.org/projects/esmf/download/) (version 8.0.0 or newer) and [gFTL](https://github.com/nasa/gFTL). These libraries can be installed easily with [gchp-thirdparty](https://github.com/LiamBindle/gchp-thirdparty). You can install these yourself (local install), or ask your system administrator to install these for all users. Below are the steps for installing these libraries with [gchp-thirdparty](https://github.com/LiamBindle/gchp-thirdparty).
+GCHP depends on two more libraries, [ESMF](https://www.earthsystemcog.org/projects/esmf/download/) (version 8.0.0 or newer) and [gFTL](https://github.com/nasa/gFTL), which can installed easily with [gchp-thirdparty](https://github.com/LiamBindle/gchp-thirdparty). You can install these yourself (local install), or ask your system administrator to install these for all users. Below are the steps for installing these libraries with [gchp-thirdparty](https://github.com/LiamBindle/gchp-thirdparty).
 
 1. Clone the [gchp-thirdparty](<https://github.com/LiamBindle/gchp-thirdparty>) repo and create a build directory.
    ```sh
@@ -23,7 +23,7 @@ GCHP depends on two more libraries: [ESMF](https://www.earthsystemcog.org/projec
    cmake ..                                                     # ".." is the souce code dir
    cmake -DCMAKE_INSTALL_PREFIX=<path to install location> .    # "."  is the build dir (pointing to the source dir or build dir is okay after cmake is called the first time)
    ```
-   Personally, I usually install these to `gchp-thirdparty/install` so I would do
+   Personally, for a local install, I usually install these to `gchp-thirdparty/install` so I would do
    ```sh
    mkdir ../install   # make the gchp-thirdparty/install directory
    cmake ..
@@ -65,12 +65,11 @@ Now we need to configure the build, compile GCHP, and then install the built exe
    cd build
    ```
 
-2. Run CMake to configure the build and generate the build scripts.
+2. Run CMake to configure the build and generate the build scripts. The first command will return an error saying it wasn't able to find where GCHP's third-party dependencies were installed. The `-DGCHP_THIRDPARTY_INSTALL` argument in the second command tells CMake where these third-party libraries are (from [Pre: Install third-party libraries](#pre-install-third-party-libraries)).
    ```sh
    cmake <path to GEOS-Chem code>  # Again, first call needs to point to the source code. Subsequent calls can point to the source dir or build dir
-   cmake -DGCHP_THIRDPARTY_INSTALL=<path to installed location> .
+   cmake -DGCHP_THIRDPARTY_INSTALL=<path to where third-party libraries were installed> .  # don't forget the trailing "."
    ```
-   The first command will return an error saying it wasn't able to find where GCHP's third-party dependencies were installed. The second command tells CMake where they are installed.
 
 3. Compile the GCHP executable and install it in your run directory. This will take a little while (~10 min).
    ```sh
