@@ -1,6 +1,6 @@
 ## Setup
 
-#### 1. Pick the compilers you want to use.
+**1. Pick the compilers you want to use.**
 
 Set `CC`, `CXX`, and `FC` in your `~/.bashrc` file to the compilers you want to use.
 
@@ -21,7 +21,7 @@ liam:~> source ~/.bashrc
 - [NetCDF-Fortran](https://www.unidata.ucar.edu/downloads/netcdf/index.jsp) (version 4.0 or greater)
 - [CMake](https://cmake.org/download/) (version 3.5 or greater)
 
-3. Check that your environment satisfies the requirements
+**3. Check that your environment satisfies the requirements.**
 
    ```console
    liam:~> $CC --version
@@ -43,11 +43,9 @@ liam:~> source ~/.bashrc
    CMake suite maintained and supported by Kitware (kitware.com/cmake).
    ```
 
-   
-
 ## Building GEOS-Chem
 
-1. Clone the GEOS-Chem source code and checkout `feature/CMake`.
+**1. Clone the GEOS-Chem source code and checkout `feature/CMake`.**
 
 ```console
 liam:~> git clone https://github.com/LiamBindle/geos-chem.git
@@ -55,20 +53,20 @@ liam:~> cd geos-chem
 liam:~/geos-chem> git checkout feature/CMake
 ```
 
-2. Navigate to your run directory.
+**2. Navigate to your run directory.**
 
 ```console
 liam:~> cd ~/rundirs/geosfp_4x5_standard
 ```
 
-3. Create a build directory.
+**3. Create a build directory and `cd` into it.**
 
 ```console
 liam:~/rundirs/geosfp_4x5_standard> mkdir build
 liam:~/rundirs/geosfp_4x5_standard> cd build
 ```
 
-4. Initialize your build directory.
+**4. Initialize your build directory.**
 
 ```console
 liam:~/rundirs/geosfp_4x5_standard/build> cmake ~/geos-chem
@@ -79,7 +77,7 @@ liam:~/rundirs/geosfp_4x5_standard/build> cmake ~/geos-chem
 
 ---
 
-#### Option 1: Add `NetCDF_ROOT` to your environment
+**Option 1: Add `NetCDF_ROOT` to your environment**
 Set `NetCDF_ROOT` in your `~/.bashrc`.
 ```
 export NetCDF_ROOT="$(nc-config --prefix);$(nf-config --prefix)"
@@ -89,7 +87,7 @@ Source your `~/.bashrc` and then rerun `cmake`.
 liam:~/rundirs/geosfp_4x5_standard/build> source ~/.bashrc
 liam:~/rundirs/geosfp_4x5_standard/build> cmake .
 ```
-#### Option 2: Add NetCDF install prefixs to CMake's search paths
+**Option 2: Add NetCDF install prefixs to CMake's search paths**
 Point CMake to your NetCDF-C and NetCDF-Fortran install locations with the `CMAKE_PREFIX_PATH` variable.
 ```console
 liam:~/rundirs/geosfp_4x5_standard/build> cmake -DCMAKE_PREFIX_PATH="$(nc-config --prefix);$(nf-config --prefix)" .
@@ -98,12 +96,12 @@ liam:~/rundirs/geosfp_4x5_standard/build> cmake -DCMAKE_PREFIX_PATH="$(nc-config
 </p>
 </details>
 
-5. Compile GEOS-Chem.
+**5. Compile GEOS-Chem.**
 ```console
 liam:~/rundirs/geosfp_4x5_standard/build> make
 ```
 
-6. Install `geos.mp` in your run directory.
+**6. Install `geos.mp` in your run directory.**
 ```console
 liam:~/rundirs/geosfp_4x5_standard/build> make install
 ```
