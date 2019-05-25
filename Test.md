@@ -72,7 +72,7 @@ liam:~/rundirs/geosfp_4x5_standard> cd build
 liam:~/rundirs/geosfp_4x5_standard/build> cmake ~/geos-chem
 ```
 
-    <details><summary>Error: Can't find NetCDF </summary>
+<details><summary>Error: Can't find NetCDF </summary>
 <p>
 
 ---
@@ -95,6 +95,13 @@ liam:~/rundirs/geosfp_4x5_standard/build> cmake -DCMAKE_PREFIX_PATH="$(nc-config
 ---
 </p>
 </details>
+
+
+Rerun `cmake` to reprint the configuration status. Read the output and check that the configuration passed (i.e. succeeded) and that build files were generated.
+
+```console
+liam:~/rundirs/geosfp_4x5_standard/build> cmake .
+```
 
 **5. Compile GEOS-Chem.**
 ```console
