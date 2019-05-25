@@ -80,6 +80,8 @@ liam:~/rundirs/geosfp_4x5_standard/build> cmake ~/geos-chem
 <details><summary>Error: Can't find NetCDF </summary>
 <p>
 
+---
+
 #### Option 1
 Point CMake to your NetCDF-C and NetCDF-Fortran install locations with the `CMAKE_PREFIX_PATH` variable.
 ```console
@@ -99,6 +101,8 @@ Rerun `cmake`.
 ```console
 liam:~/rundirs/geosfp_4x5_standard/build> cmake .
 ```
+---
+
 </p>
 </details>
 
