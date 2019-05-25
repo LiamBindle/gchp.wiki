@@ -110,7 +110,7 @@ liam:~/rundirs/geosfp_4x5_standard/build> cmake .
   * CMAKE_BUILD_TYPE:     [Release]  Debug
 -- Run directory setup: 
   + RUNDIR:       ..
--- Bootstrapping /data10/bindle/test4/cmake-rundirs/geosfp_4x5_standard/build2/..
+-- Bootstrapping ~/rundirs/geosfp_4x5_standard/build2/..
 -- GEOS-Chem implementation type:
   * IMPL:         [Classic]  GCHP
 -- GEOS-Chem repository (last commit): 1736beb 
@@ -133,7 +133,7 @@ liam:~/rundirs/geosfp_4x5_standard/build> cmake .
   ...             -traceback  -qopenmp  -DLINUX_IFORT
 -- Configuring done 
 -- Generating done 
--- Build files have been written to: /stetson-home/bindle/rundirs/geosfp_4x5_standard/build
+-- Build files have been written to: ~/rundirs/geosfp_4x5_standard/build
 ```
 
 **5. Compile GEOS-Chem.**
