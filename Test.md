@@ -93,15 +93,11 @@ Set `NetCDF_ROOT` in your `~/.bashrc`.
 ```
 export NetCDF_ROOT="$(nc-config --prefix);$(nf-config --prefix)"
 ``` 
-Source your `~/.bashrc`.
+Source your `~/.bashrc` and then rerun `cmake`.
 ```console
 liam:~/rundirs/geosfp_4x5_standard/build> source ~/.bashrc
-```
-Rerun `cmake`.
-```console
 liam:~/rundirs/geosfp_4x5_standard/build> cmake .
 ```
----
 
 </p>
 </details>
