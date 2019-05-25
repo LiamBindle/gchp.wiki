@@ -83,12 +83,6 @@ liam:~/rundirs/geosfp_4x5_standard/build> cmake ~/geos-chem
 ---
 
 #### Option 1
-Point CMake to your NetCDF-C and NetCDF-Fortran install locations with the `CMAKE_PREFIX_PATH` variable.
-```console
-liam:~/rundirs/geosfp_4x5_standard/build> cmake -DCMAKE_PREFIX_PATH="$(nc-config --prefix);$(nf-config --prefix)" .
-```
-
-#### Option 2
 Set `NetCDF_ROOT` in your `~/.bashrc`.
 ```
 export NetCDF_ROOT="$(nc-config --prefix);$(nf-config --prefix)"
@@ -98,7 +92,20 @@ Source your `~/.bashrc` and then rerun `cmake`.
 liam:~/rundirs/geosfp_4x5_standard/build> source ~/.bashrc
 liam:~/rundirs/geosfp_4x5_standard/build> cmake .
 ```
-
+#### Option 2
+Point CMake to your NetCDF-C and NetCDF-Fortran install locations with the `CMAKE_PREFIX_PATH` variable.
+```console
+liam:~/rundirs/geosfp_4x5_standard/build> cmake -DCMAKE_PREFIX_PATH="$(nc-config --prefix);$(nf-config --prefix)" .
+```
 </p>
 </details>
 
+5. Compile GEOS-Chem.
+```console
+liam:~/rundirs/geosfp_4x5_standard/build> make
+```
+
+6. Install `geos.mp` in your run directory.
+```console
+liam:~/rundirs/geosfp_4x5_standard/build> make install
+```
