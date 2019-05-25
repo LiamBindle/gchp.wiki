@@ -72,7 +72,7 @@ liam:~/rundirs/geosfp_4x5_standard> cd build
 liam:~/rundirs/geosfp_4x5_standard/build> cmake ~/geos-chem
 ```
 
-<details><summary>Error: Can't find NetCDF </summary>
+    <details><summary>Error: Can't find NetCDF </summary>
 <p>
 
 ---
