@@ -97,6 +97,7 @@ Point CMake to your NetCDF-C and NetCDF-Fortran install locations with the `CMAK
 ```console
 liam:~/rundirs/geosfp_4x5_standard/build> cmake -DCMAKE_PREFIX_PATH="$(nc-config --prefix);$(nf-config --prefix)" .
 ```
+---
 </p>
 </details>
 
