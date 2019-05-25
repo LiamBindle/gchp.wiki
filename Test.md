@@ -97,10 +97,43 @@ liam:~/rundirs/geosfp_4x5_standard/build> cmake -DCMAKE_PREFIX_PATH="$(nc-config
 </details>
 
 
-Rerun `cmake` to reprint the configuration status. Read the output and check that the configuration passed (i.e. succeeded) and that build files were generated.
+Rerun `cmake` to reprint the configuration status. Read the output and check that the configuration passed (i.e. succeeded) and that build files were generated. Your output should look something like the following.
 
 ```console
 liam:~/rundirs/geosfp_4x5_standard/build> cmake .
+-- Selected compilers: 
+    C:       /software/parallel_studio_xe_2017_update5/bin/icc
+    C++:     /software/parallel_studio_xe_2017_update5/bin/icpc
+    Fortran: /software/parallel_studio_xe_2017_update5/bin/ifort
+-- Common CMake variables:
+  + CMAKE_PREFIX_PATH:
+  * CMAKE_BUILD_TYPE:     [Release]  Debug
+-- Run directory setup: 
+  + RUNDIR:       ..
+-- Bootstrapping /data10/bindle/test4/cmake-rundirs/geosfp_4x5_standard/build2/..
+-- GEOS-Chem implementation type:
+  * IMPL:         [Classic]  GCHP
+-- GEOS-Chem repository (last commit): 1736beb 
+-- General settings: 
+  * MET:          [GEOS_FP]  MERRA2 
+  * NESTED:       TRUE  [FALSE]
+  * GRID:         [4x5]  2x2.5
+  * MECH:         [Standard]  Tropchem  SOA_SVPOA
+  * LAYERS:       47  [72]
+  * RRTMG:        TRUE  [FALSE]
+  * GTMM:         TRUE  [FALSE]
+  * TIMERS:       TRUE  [FALSE]
+  * DIAG:         [NC]  [BPCH]
+  * PREC:         REAL4  [REAL8]
+-- Resulting definitions/options:
+  + GC_DEFINES:   GEOS_FP  GRID4x5  NC_DIAG  NC_HAS_COMPRESSION  BPCH_DIAG
+  ...             BPCH_TIMESER  BPCH_TPBC  USE_REAL8
+  + FC_OPTIONS:   -cpp  -w  -auto  -noalign  -convert  big_endian
+  ...             -fp-model  source  -mcmodel=medium  -shared-intel
+  ...             -traceback  -qopenmp  -DLINUX_IFORT
+-- Configuring done 
+-- Generating done 
+-- Build files have been written to: /stetson-home/bindle/rundirs/geosfp_4x5_standard/build
 ```
 
 **5. Compile GEOS-Chem.**
