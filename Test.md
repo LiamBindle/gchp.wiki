@@ -1,6 +1,6 @@
 ## Setup
 
-1. Pick the compilers you want to use.
+#### 1. Pick the compilers you want to use.
 
 Set `CC`, `CXX`, and `FC` in your `~/.bashrc` file to the compilers you want to use.
 
@@ -16,13 +16,10 @@ Then, reload your environment.
 liam:~> source ~/.bashrc
 ```
 
-2. Review GEOS-Chem's requirements.
-
-| Requirement                                                  | Minimum version |
-| :----------------------------------------------------------- | :-------------: |
-| [NetCDF-C](https://www.unidata.ucar.edu/downloads/netcdf/index.jsp) |       4.0       |
-| [NetCDF-Fortran](https://www.unidata.ucar.edu/downloads/netcdf/index.jsp) |       4.0       |
-| [CMake](https://cmake.org/download/)                         |       3.5       |
+**2. Review GEOS-Chem's requirements.**
+- [NetCDF-C](https://www.unidata.ucar.edu/downloads/netcdf/index.jsp) (version 4.0 or greater)
+- [NetCDF-Fortran](https://www.unidata.ucar.edu/downloads/netcdf/index.jsp) (version 4.0 or greater)
+- [CMake](https://cmake.org/download/) (version 3.5 or greater)
 
 3. Check that your environment satisfies the requirements
 
