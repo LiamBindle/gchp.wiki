@@ -78,6 +78,7 @@ liam:~/rundirs/geosfp_4x5_standard/build> cmake ~/geos-chem
 ---
 
 **Option 1: Add `NetCDF_ROOT` to your environment**
+
 Set `NetCDF_ROOT` in your `~/.bashrc`.
 ```
 export NetCDF_ROOT="$(nc-config --prefix);$(nf-config --prefix)"
@@ -88,6 +89,7 @@ liam:~/rundirs/geosfp_4x5_standard/build> source ~/.bashrc
 liam:~/rundirs/geosfp_4x5_standard/build> cmake .
 ```
 **Option 2: Add NetCDF install prefixs to CMake's search paths**
+
 Point CMake to your NetCDF-C and NetCDF-Fortran install locations with the `CMAKE_PREFIX_PATH` variable.
 ```console
 liam:~/rundirs/geosfp_4x5_standard/build> cmake -DCMAKE_PREFIX_PATH="$(nc-config --prefix);$(nf-config --prefix)" .
