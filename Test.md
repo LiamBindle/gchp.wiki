@@ -99,7 +99,7 @@ liam:~/rundirs/geosfp_4x5_standard/build> cmake -DCMAKE_PREFIX_PATH="$(nc-config
 </details>
 
 
-Rerun `cmake` to reprint the configuration status. Read the output and check that the configuration passed (i.e. succeeded) and that build files were generated. Your output should look something like the following.
+Rerun `cmake` to reprint the status of your configuration. Read the output and check that the configuration finished (i.e. succeeded). Your output should look similar to the following output.
 
 ```console
 liam:~/rundirs/geosfp_4x5_standard/build> cmake .
